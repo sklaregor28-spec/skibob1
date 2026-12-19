@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "skebobmod",
+  "version": "${version}",
+  "name": "Skebob Companion Mod",
+  "description": "Adds Skebob with a black round head on long legs that follows the player like a dog.",
+  "authors": ["SkebobCreator"],
+  "contact": {
+    "homepage": "https://modrinth.com/",
+    "sources": "https://github.com/"
+  },
+  "license": "MIT",
+  "icon": "assets/skebobmod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.skebob.SkebobMod"],
+    "client": ["com.skebob.SkebobClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
